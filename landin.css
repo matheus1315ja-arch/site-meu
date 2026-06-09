@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(87, 86, 86);
+}
+h1{
+    color: white;
+}
+.container {
+  width: 600px;
+  height: auto; /
+  display:flex;
+  justify-content:flex-end;
+
+}
+h2{
+    color: black
+}
+button {
+border:2px solid black
+}
